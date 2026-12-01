@@ -477,7 +477,7 @@ TRAD["egipto-1"] = {
       { subtitulo: "Philip Glass, 1984 · To listen to",
         texto: "Philip Glass's opera: beyond words. Hypnotic, with a great production at the Metropolitan Opera. You won't regret it.",
         escenaPie: "Akhnaten by Philip Glass, on record.",
-        videos: [ { titulo: "First video" }, { titulo: "Second video" } ] }
+        videos: [ { titulo: "Metropolitan Opera, Act I" }, { titulo: "Second video" } ] }
     ] },
   fr: { titulo: "L'Égypte : à lire, à voir et à écouter",
     entradilla: "Aujourd'hui, trois joyaux : à lire, à voir et à écouter.",
@@ -491,7 +491,7 @@ TRAD["egipto-1"] = {
       { subtitulo: "Philip Glass, 1984 · À écouter",
         texto: "L'opéra de Philip Glass : indescriptible. Hypnotique, avec une superbe mise en scène au Metropolitan Opera. Vous ne le regretterez pas.",
         escenaPie: "Akhnaten de Philip Glass, en disque.",
-        videos: [ { titulo: "Première vidéo" }, { titulo: "Deuxième vidéo" } ] }
+        videos: [ { titulo: "Metropolitan Opera, acte I" }, { titulo: "Deuxième vidéo" } ] }
     ] },
   zh: { titulo: "埃及：可读、可看、可听",
     entradilla: "今天介绍三件珍品：一本可读，一部可看，一部可听。",
@@ -505,7 +505,7 @@ TRAD["egipto-1"] = {
       { subtitulo: "菲利普·格拉斯，1984 · 可听",
         texto: "菲利普·格拉斯的歌剧：难以言表。令人着迷，大都会歌剧院的演出也十分出色。你不会后悔的。",
         escenaPie: "菲利普·格拉斯《Akhnaten》唱片。",
-        videos: [ { titulo: "视频一" }, { titulo: "视频二" } ] }
+        videos: [ { titulo: "大都会歌剧院，第一幕" }, { titulo: "视频二" } ] }
     ] },
   ja: { titulo: "エジプト：読む、観る、聴く",
     entradilla: "今日は三つの宝物を。読むもの、観るもの、聴くもの。",
@@ -519,6 +519,6 @@ TRAD["egipto-1"] = {
       { subtitulo: "フィリップ・グラス、1984 · 聴く",
         texto: "フィリップ・グラスのオペラ。言葉では言い表せません。催眠的で、メトロポリタン歌劇場の舞台も見事。後悔はさせません。",
         escenaPie: "フィリップ・グラス『Akhnaten』のレコード。",
-        videos: [ { titulo: "動画 1" }, { titulo: "動画 2" } ] }
+        videos: [ { titulo: "メトロポリタン・オペラ 第1幕" }, { titulo: "動画 2" } ] }
     ] }
 };
