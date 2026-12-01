@@ -461,3 +461,64 @@ Object.assign(TRAD["3-frases-para-empezar"], {
         texto: "私は神経症です。好きなものが日に日に減っていきます。" }
     ] }
 });
+
+
+/* ---------- Egipto 1 ---------- */
+TRAD["egipto-1"] = {
+  en: { titulo: "Egypt: to read, to watch and to listen to",
+    entradilla: "Today, three gems: one to read, one to watch and one to listen to.",
+    items: [
+      { titulo: "Sinuhe the Egyptian", subtitulo: "Mika Waltari, 1945 · To read",
+        texto: "Mika Waltari's essential book, one of the finest novels of the 20th century. It follows Sinuhe's fortunes from his birth to his death: a full life that hooks you from the first sentence to the last.\n\nIf you can read it in the Janés or the Círculo de Lectores editions, the pleasure is even greater." },
+      { titulo: "Pharaoh", subtitulo: "Jerzy Kawalerowicz, 1966 · To watch",
+        texto: "The film by the Polish director Jerzy Kawalerowicz, a 20th-century filmmaker who seems to have lived in New Kingdom Egypt. It is based on the novel by Bolesław Prus.\n\nI've seen that it's available on YouTube.",
+        videos: [ { titulo: "The film" } ],
+        enlaces: [ { texto: "A superb article on the film by Ana Teresa Corral Granados (in Spanish)" } ] },
+      { subtitulo: "Philip Glass, 1984 · To listen to",
+        texto: "Philip Glass's opera: beyond words. Hypnotic, with a great production at the Metropolitan Opera. You won't regret it.",
+        escenaPie: "Akhnaten by Philip Glass, on record.",
+        videos: [ { titulo: "First video" }, { titulo: "Second video" } ] }
+    ] },
+  fr: { titulo: "L'Égypte : à lire, à voir et à écouter",
+    entradilla: "Aujourd'hui, trois joyaux : à lire, à voir et à écouter.",
+    items: [
+      { titulo: "Sinouhé l'Égyptien", subtitulo: "Mika Waltari, 1945 · À lire",
+        texto: "L'indispensable livre de Mika Waltari, l'un des meilleurs romans du XXe siècle. Il raconte les vicissitudes de Sinouhé de sa naissance à sa mort : une vie pleine qui vous happe de la première à la dernière phrase.\n\nSi vous pouvez le lire dans les éditions Janés ou Círculo de Lectores, le plaisir n'en est que plus grand." },
+      { titulo: "Pharaon", subtitulo: "Jerzy Kawalerowicz, 1966 · À voir",
+        texto: "Le film du Polonais Jerzy Kawalerowicz, un cinéaste du XXe siècle qui semble avoir vécu dans l'Égypte du Nouvel Empire. Il est adapté du roman de Bolesław Prus.\n\nJ'ai vu qu'il est disponible sur YouTube.",
+        videos: [ { titulo: "Le film" } ],
+        enlaces: [ { texto: "Un excellent article d'Ana Teresa Corral Granados sur le film (en espagnol)" } ] },
+      { subtitulo: "Philip Glass, 1984 · À écouter",
+        texto: "L'opéra de Philip Glass : indescriptible. Hypnotique, avec une superbe mise en scène au Metropolitan Opera. Vous ne le regretterez pas.",
+        escenaPie: "Akhnaten de Philip Glass, en disque.",
+        videos: [ { titulo: "Première vidéo" }, { titulo: "Deuxième vidéo" } ] }
+    ] },
+  zh: { titulo: "埃及：可读、可看、可听",
+    entradilla: "今天介绍三件珍品：一本可读，一部可看，一部可听。",
+    items: [
+      { titulo: "埃及人辛努赫", subtitulo: "米卡·瓦尔塔利，1945 · 可读",
+        texto: "米卡·瓦尔塔利不可错过的作品，二十世纪最好的小说之一。它讲述了辛努赫从出生到死亡的人生沉浮：充实的一生，从第一句到最后一句都扣人心弦。\n\n如果能读到 Janés 或 Círculo de Lectores 的版本，乐趣更是加倍。" },
+      { titulo: "法老", subtitulo: "耶日·卡瓦莱罗维奇，1966 · 可看",
+        texto: "波兰导演耶日·卡瓦莱罗维奇的电影，这位二十世纪的导演仿佛曾生活在埃及新王国时期。影片改编自博莱斯瓦夫·普鲁斯的小说。\n\n我看到 YouTube 上可以观看。",
+        videos: [ { titulo: "电影" } ],
+        enlaces: [ { texto: "Ana Teresa Corral Granados 关于这部电影的精彩文章（西班牙语）" } ] },
+      { subtitulo: "菲利普·格拉斯，1984 · 可听",
+        texto: "菲利普·格拉斯的歌剧：难以言表。令人着迷，大都会歌剧院的演出也十分出色。你不会后悔的。",
+        escenaPie: "菲利普·格拉斯《Akhnaten》唱片。",
+        videos: [ { titulo: "视频一" }, { titulo: "视频二" } ] }
+    ] },
+  ja: { titulo: "エジプト：読む、観る、聴く",
+    entradilla: "今日は三つの宝物を。読むもの、観るもの、聴くもの。",
+    items: [
+      { titulo: "エジプト人シヌヘ", subtitulo: "ミカ・ワルタリ、1945 · 読む",
+        texto: "ミカ・ワルタリの必読の一冊で、20世紀最高の小説のひとつ。シヌヘの誕生から死までの波乱を描きます。最初の一文から最後の一文まで引き込まれる、満ち足りた人生の物語です。\n\nJanés版やCírculo de Lectores版で読めれば、喜びはさらに増します。" },
+      { titulo: "ファラオ", subtitulo: "イェジー・カヴァレロヴィチ、1966 · 観る",
+        texto: "ポーランドの監督イェジー・カヴァレロヴィチの映画。20世紀の人なのに、まるで新王国時代のエジプトに生きていたかのよう。ボレスワフ・プルスの小説が原作です。\n\nYouTubeで観られるようです。",
+        videos: [ { titulo: "映画" } ],
+        enlaces: [ { texto: "Ana Teresa Corral Granados による素晴らしい映画評（スペイン語）" } ] },
+      { subtitulo: "フィリップ・グラス、1984 · 聴く",
+        texto: "フィリップ・グラスのオペラ。言葉では言い表せません。催眠的で、メトロポリタン歌劇場の舞台も見事。後悔はさせません。",
+        escenaPie: "フィリップ・グラス『Akhnaten』のレコード。",
+        videos: [ { titulo: "動画 1" }, { titulo: "動画 2" } ] }
+    ] }
+};

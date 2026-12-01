@@ -246,6 +246,9 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; text-wrap: balance; 
 html:lang(zh) body { font-family: "Source Serif 4", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif; }
 html:lang(ja) body { font-family: "Source Serif 4", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "Meiryo", serif; }
 html:lang(zh) .pieza blockquote, html:lang(ja) .pieza blockquote, html:lang(zh) .cierre, html:lang(ja) .cierre { font-style: normal; }
+.enlace { margin: 14px 0 0; }
+.enlace a { font-family: var(--display); font-weight: 700; color: var(--acento); text-decoration: none; }
+.enlace a:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -305,6 +308,33 @@ const FOTOS_POR_DIA = [
       En "Frases": titulo = autor de la frase; cita = la frase.
    ===================================================================== */
 const ARTICULOS = [
+  {
+    id: "egipto-1",
+    fecha: "2026-12-01",
+    categoria: "Sinestesia",
+    titulo: "Egipto: para leer, para ver y para escuchar",
+    entradilla: "Hoy hablamos de tres joyas: para leer, para ver y para escuchar.",
+    items: [
+      { titulo: "Sinuhé, el egipcio", subtitulo: "Mika Waltari, 1945 · Para leer",
+        imagen: "img/egipto-sinuhe.jpg",
+        texto: "El imprescindible libro de Mika Waltari, una de las mejores novelas del siglo XX. Narra las vicisitudes de Sinuhé desde su nacimiento hasta su muerte: una vida plena que engancha desde la primera frase hasta la última.\n\nSi además lo podéis leer en las ediciones de Janés o en la de Círculo de Lectores, el placer aumenta." },
+      { titulo: "Faraón", subtitulo: "Jerzy Kawalerowicz, 1966 · Para ver",
+        imagen: "img/egipto-faraon.jpg",
+        texto: "La película del polaco Jerzy Kawalerowicz, un director del siglo XX que parece que hubiera vivido en el Imperio Nuevo egipcio. Está basada en la novela de Bolesław Prus.\n\nHe visto que está colgada en YouTube.",
+        videos: [ { url: "https://www.youtube.com/watch?v=CFpvrpWQWEQ", titulo: "La película" } ],
+        enlaces: [ { url: "https://www.metakinema.es/metakineman24s4a1_Pharaoh_Kawalerowicz_Ana_Corral.html", texto: "Un magnífico artículo de Ana Teresa Corral Granados sobre la película" } ] },
+      { titulo: "Akhnaten", subtitulo: "Philip Glass, 1984 · Para escuchar",
+        imagen: "img/egipto-akhnaten-met.jpg",
+        texto: "La ópera de Philip Glass: indescriptible. Hipnótica, y con una gran representación en el Metropolitan. No os arrepentiréis.",
+        escenaImagen: "img/egipto-akhnaten-disco.jpg",
+        escenaPie: "Akhnaten, de Philip Glass, en disco.",
+        videos: [
+          { url: "https://www.youtube.com/watch?v=jlcdS3Uzlzk", titulo: "Primer vídeo" },
+          { url: "https://www.youtube.com/watch?v=AyhxGoBOarQ", titulo: "Segundo vídeo" }
+        ] }
+    ],
+    cierre: ""
+  },
   {
     id: "3-canciones-de-musicales",
     fecha: "2026-11-28",
@@ -644,6 +674,7 @@ function articulo(a0) {
       (it.escenaImagen ? '<figure class="foto-escena"><img src="' + esc(it.escenaImagen) + '" alt="' + esc(it.escenaPie || it.titulo) + '" loading="lazy">' + (it.escenaPie ? "<figcaption>" + esc(it.escenaPie) + "</figcaption>" : "") + "</figure>" : "") +
       (it.video ? '<div class="escena"><span class="escena-etiqueta">' + esc(it.video.titulo || T().video) + "</span>" + (it.video.texto ? parrafos(it.video.texto) : "") + "</div>" + videoHtml(it.video) : "") +
       (it.videos ? it.videos.map(v => '<p class="video-etiqueta">' + esc(v.titulo || T().video) + "</p>" + videoHtml(v)).join("") : "") +
+      (it.enlaces ? it.enlaces.map(e => '<p class="enlace"><a href="' + esc(e.url) + '" target="_blank" rel="noopener">→ ' + esc(e.texto) + "</a></p>").join("") : "") +
       "</div>" + (it.imagen ? '<img class="cartel" src="' + esc(it.imagen) + '" alt="' + esc(it.titulo) + '" loading="lazy">' : "") + "</div></section>";
   });
   if (a.cierre) h += '<p class="cierre">' + esc(a.cierre) + "</p>";
