@@ -5,7 +5,7 @@
 const IDIOMAS = ["es", "en", "fr"];
 
 const UI = {
-  es: { inicio: "Inicio", galeria: "Galería", anteriores: "Anteriores", articulos: "Artículos",
+  es: { loUltimo: "Lo último", inicio: "Inicio", galeria: "Galería", anteriores: "Anteriores", articulos: "Artículos",
         articulo1: "artículo", articuloN: "artículos", piezas: "piezas",
         vacioTema: "Todavía no hay artículos en este tema.", pronto: "Muy pronto, el primer artículo.",
         indiceDe: n => "Índice de " + n.toLowerCase(), frase: "Frase", detalle: "Detalle", publicadaEn: "Publicada en",
@@ -16,7 +16,7 @@ const UI = {
         fotoDia: "Foto del día", cerrar: "Cerrar", idioma: "Idioma",
         meses: ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],
         fecha: (d, m, a) => d + " de " + m + " de " + a, comillas: t => "«" + t + "»" },
-  en: { inicio: "Home", galeria: "Gallery", anteriores: "Earlier posts", articulos: "Posts",
+  en: { loUltimo: "Latest", inicio: "Home", galeria: "Gallery", anteriores: "Earlier posts", articulos: "Posts",
         articulo1: "post", articuloN: "posts", piezas: "pieces",
         vacioTema: "No posts in this section yet.", pronto: "The first post is coming soon.",
         indiceDe: n => "Index: " + n, frase: "Quote", detalle: "Details", publicadaEn: "Published in",
@@ -27,7 +27,7 @@ const UI = {
         fotoDia: "Photo of the day", cerrar: "Close", idioma: "Language",
         meses: ["January","February","March","April","May","June","July","August","September","October","November","December"],
         fecha: (d, m, a) => d + " " + m + " " + a, comillas: t => "“" + t + "”" },
-  fr: { inicio: "Accueil", galeria: "Galerie", anteriores: "Articles précédents", articulos: "Articles",
+  fr: { loUltimo: "Nouveautés", inicio: "Accueil", galeria: "Galerie", anteriores: "Articles précédents", articulos: "Articles",
         articulo1: "article", articuloN: "articles", piezas: "pièces",
         vacioTema: "Pas encore d'articles dans cette rubrique.", pronto: "Le premier article arrive bientôt.",
         indiceDe: n => "Index : " + n.toLowerCase(), frase: "Citation", detalle: "Détail", publicadaEn: "Publié dans",
@@ -249,7 +249,7 @@ const TRAD = {
    ===================================================================== */
 IDIOMAS.push("zh", "ja");
 
-UI.zh = { inicio: "首页", galeria: "画廊", anteriores: "往期文章", articulos: "文章",
+UI.zh = { loUltimo: "最新", inicio: "首页", galeria: "画廊", anteriores: "往期文章", articulos: "文章",
   articulo1: "篇文章", articuloN: "篇文章", piezas: "件作品",
   vacioTema: "本栏目暂无文章。", pronto: "第一篇文章即将发布。",
   indiceDe: n => n + "索引", frase: "名言", detalle: "详情", publicadaEn: "发表于",
@@ -260,7 +260,7 @@ UI.zh = { inicio: "首页", galeria: "画廊", anteriores: "往期文章", artic
   fotoDia: "今日图片", cerrar: "关闭", idioma: "语言",
   meses: [], fecha: (d, m, a, n) => a + "年" + n + "月" + d + "日", comillas: t => "“" + t + "”" };
 
-UI.ja = { inicio: "ホーム", galeria: "ギャラリー", anteriores: "過去の記事", articulos: "記事",
+UI.ja = { loUltimo: "最新", inicio: "ホーム", galeria: "ギャラリー", anteriores: "過去の記事", articulos: "記事",
   articulo1: "件の記事", articuloN: "件の記事", piezas: "作品",
   vacioTema: "このカテゴリーにはまだ記事がありません。", pronto: "最初の記事はまもなく公開します。",
   indiceDe: n => n + "の索引", frase: "名言", detalle: "詳細", publicadaEn: "掲載記事",
@@ -520,5 +520,34 @@ TRAD["egipto-1"] = {
         texto: "フィリップ・グラスのオペラ。言葉では言い表せません。催眠的で、メトロポリタン歌劇場の舞台も見事。後悔はさせません。",
         escenaPie: "フィリップ・グラス『Akhnaten』のレコード。",
         videos: [ { titulo: "メトロポリタン・オペラ 第1幕" }, { titulo: "メトロポリタン・オペラ 第2幕" } ] }
+    ] }
+};
+
+
+/* ---------- Música: 3 potentes ---------- */
+TRAD["3-potentes-para-animarnos"] = {
+  en: { titulo: "3 powerful ones to lift us up", entradilla: "Three songs with real punch to lift your spirits.",
+    items: [
+      { texto: "Lemmy at his purest: a slow, heavy, dark song about war and human cruelty." },
+      { texto: "It opens with the toll of a bell and kicks off Back in Black, the first album with Brian Johnson after Bon Scott's death." },
+      { texto: "A pharaoh who doesn't want to die, the eye of Horus and Osiris: Iron Maiden went to Egypt too. A perfect fit after today's post on Egypt." }
+    ] },
+  fr: { titulo: "3 morceaux puissants pour nous remonter le moral", entradilla: "Trois chansons qui ont du punch pour remonter le moral.",
+    items: [
+      { texto: "Lemmy à l'état pur : un morceau lent, lourd et sombre sur la guerre et la cruauté humaine." },
+      { texto: "Il commence par le glas d'une cloche et ouvre Back in Black, le premier album avec Brian Johnson après la mort de Bon Scott." },
+      { texto: "Un pharaon qui ne veut pas mourir, l'œil d'Horus et Osiris : Iron Maiden aussi est allé en Égypte. Tombe à pic après l'article d'aujourd'hui sur l'Égypte." }
+    ] },
+  zh: { titulo: "3 首提神的强劲歌曲", entradilla: "三首充满力量的歌，为你提振精神。",
+    items: [
+      { texto: "最纯粹的莱米：一首缓慢、沉重而黑暗的歌，关于战争与人性的残酷。" },
+      { texto: "以一声钟响开场，是《Back in Black》的第一首歌，也是邦·斯科特去世后布莱恩·约翰逊加入的第一张专辑。" },
+      { texto: "一位不愿死去的法老、荷鲁斯之眼与奥西里斯：铁娘子乐队也去了埃及。在今天关于埃及的文章之后，正好应景。" }
+    ] },
+  ja: { titulo: "元気が出るパワフルな 3 曲", entradilla: "気分を上げてくれる、力強い3曲。",
+    items: [
+      { texto: "レミーの真骨頂。戦争と人間の残酷さを歌った、遅く、重く、暗い一曲。" },
+      { texto: "鐘の音で始まり、『Back in Black』の幕を開ける曲。ボン・スコットの死後、ブライアン・ジョンソンが加わった最初のアルバムです。" },
+      { texto: "死にたくないファラオ、ホルスの目、オシリス。アイアン・メイデンもエジプトへ行きました。今日のエジプトの記事にぴったりです。" }
     ] }
 };

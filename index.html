@@ -249,6 +249,8 @@ html:lang(zh) .pieza blockquote, html:lang(ja) .pieza blockquote, html:lang(zh) 
 .enlace { margin: 14px 0 0; }
 .enlace a { font-family: var(--display); font-weight: 700; color: var(--acento); text-decoration: none; }
 .enlace a:hover { text-decoration: underline; }
+.principal > .seccion-titulo:first-child { margin-top: 28px; }
+.destacado + .destacado { padding-top: 28px; }
 </style>
 </head>
 <body>
@@ -308,6 +310,28 @@ const FOTOS_POR_DIA = [
       En "Frases": titulo = autor de la frase; cita = la frase.
    ===================================================================== */
 const ARTICULOS = [
+  {
+    id: "3-potentes-para-animarnos",
+    fecha: "2026-12-01",
+    categoria: "Música",
+    titulo: "3 potentes para animarnos",
+    entradilla: "Tres canciones con fuerza para subir el ánimo.",
+    items: [
+      { titulo: "Brotherhood of Man", subtitulo: "Motörhead · The Wörld Is Yours, 2010",
+        imagen: "img/musica-motorhead.jpg",
+        texto: "Lemmy en estado puro: un tema lento, pesado y oscuro sobre la guerra y la crueldad del ser humano.",
+        videos: [ { url: "https://www.youtube.com/watch?v=F2SV4scvJ94", titulo: "Brotherhood of Man" } ] },
+      { titulo: "Hells Bells", subtitulo: "AC/DC · Back in Black, 1980",
+        imagen: "img/musica-acdc.jpg",
+        texto: "Empieza con el tañido de una campana y abre Back in Black, el primer disco con Brian Johnson tras la muerte de Bon Scott.",
+        videos: [ { url: "https://www.youtube.com/watch?v=qFJFonWfBBM", titulo: "Hells Bells" } ] },
+      { titulo: "Powerslave", subtitulo: "Iron Maiden · Powerslave, 1984",
+        imagen: "img/musica-iron-maiden.jpg",
+        texto: "Un faraón que no quiere morir, el ojo de Horus y Osiris: Iron Maiden también se fue a Egipto. Viene como anillo al dedo después del artículo de hoy sobre Egipto.",
+        videos: [ { url: "https://www.youtube.com/watch?v=8gKZGg2SJ1E", titulo: "Powerslave" } ] }
+    ],
+    cierre: ""
+  },
   {
     id: "egipto-1",
     fecha: "2026-12-01",
@@ -618,16 +642,21 @@ function pintarMenu(actual) {
     '<a class="tema-enlace" href="#galeria"' + (actual === "galeria" ? ' aria-current="page"' : "") + ">" + esc(T().galeria) + "</a>";
 }
 
+function bloqueDestacado(a0) {
+  const a = loc(a0);
+  return '<a class="destacado" href="#' + esc(a.id) + '"><div>' + '<div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div>" +
+    "<h2>" + esc(a.titulo) + "</h2>" + (a.entradilla ? '<p class="entradilla">' + esc(a.entradilla) + "</p>" : "") + "</div>" +
+    '<ol class="trio">' + a.items.map((it, i) =>
+      '<li><span class="num">' + (i + 1) + '</span><span class="nom">' + esc(it.titulo) + '<span class="sub">' + esc(it.cita ? T().comillas(it.cita) : it.subtitulo) + "</span></span></li>").join("") +
+    "</ol></a>";
+}
 function portada() {
   const lista = ordenados();
   pintarMenu("");
   if (!lista.length) { contenido.innerHTML = '<p class="vacio" style="padding:40px 0">' + esc(T().pronto) + "</p>"; return; }
-  const primero = loc(lista[0]), resto = lista.slice(1);
-  let h = '<a class="destacado" href="#' + esc(primero.id) + '"><div>' + '<div class="meta"><span class="etiqueta">' + esc(tn(primero.categoria)) + '</span><time>' + fechaLarga(primero.fecha) + "</time></div>" +
-    "<h2>" + esc(primero.titulo) + "</h2>" + (primero.entradilla ? '<p class="entradilla">' + esc(primero.entradilla) + "</p>" : "") + "</div>" +
-    '<ol class="trio">' + primero.items.map((it, i) =>
-      '<li><span class="num">' + (i + 1) + '</span><span class="nom">' + esc(it.titulo) + '<span class="sub">' + esc(it.cita ? T().comillas(it.cita) : it.subtitulo) + "</span></span></li>").join("") +
-    "</ol></a>";
+  const ultimoDia = lista[0].fecha;
+  const delDia = lista.filter(a => a.fecha === ultimoDia), resto = lista.filter(a => a.fecha !== ultimoDia);
+  let h = '<h2 class="seccion-titulo">' + esc(T().loUltimo) + " · " + fechaLarga(ultimoDia) + "</h2>" + delDia.map(bloqueDestacado).join("");
   h += fotosDelDia("lateral-movil");
   h += resto.length ? '<h2 class="seccion-titulo">' + esc(T().anteriores) + '</h2><div class="rejilla">' + resto.map(tarjeta).join("") + "</div>" : '<div style="height:48px"></div>';
   contenido.innerHTML = conLateral(h);
