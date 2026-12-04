@@ -60,7 +60,8 @@ const DESCRIPCION_TRAD = {
 /* Títulos de las fotos del día. */
 const OBRAS_TRAD = {
   "Autorretrato": { en: "Self-portrait", fr: "Autoportrait" },
-  "Magnetita": { en: "Magnetite", fr: "Magnétite" }
+  "Magnetita": { en: "Magnetite", fr: "Magnétite" },
+  "El mundo de Cristina": { en: "Christina's World", fr: "Le Monde de Christina", zh: "克里斯蒂娜的世界", ja: "クリスティーナの世界" }
 };
 
 /* Artículos: mismo orden de piezas que en español. */
