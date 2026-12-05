@@ -316,6 +316,22 @@ const FOTOS_POR_DIA = [
    ===================================================================== */
 const ARTICULOS = [
   {
+    id: "3-frases-de-winston-churchill",
+    fecha: "2026-12-05",
+    categoria: "Frases",
+    titulo: "3 frases de Winston Churchill",
+    entradilla: "Tres frases de Winston Churchill, con su ironía de siempre.",
+    items: [
+      { titulo: "Winston Churchill", subtitulo: "Sobre los informes",
+        cita: "Este informe, gracias a lo largo que es, está protegido contra el riesgo de ser leído." },
+      { titulo: "Winston Churchill", subtitulo: "Sobre el éxito",
+        cita: "El éxito es la habilidad de ir de fracaso en fracaso sin perder el entusiasmo." },
+      { titulo: "Winston Churchill", subtitulo: "Sobre las estadísticas",
+        cita: "Yo solo creo en las estadísticas que yo mismo he falsificado." }
+    ],
+    cierre: ""
+  },
+  {
     id: "3-potentes-para-animarnos",
     fecha: "2026-12-01",
     categoria: "Música",
@@ -607,7 +623,8 @@ function meta(a) {
 function tarjeta(a0) {
   const a = loc(a0);
   return '<a class="tarjeta" href="#' + esc(a.id) + '"><div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div><h3>" + esc(a.titulo) + '</h3><p class="tres">' +
-    a.items.map((it, i) => "<b>" + (i + 1) + "</b> " + esc(it.titulo)).join(" &nbsp;·&nbsp; ") + "</p></a>";
+    (() => { const mismo = new Set(a.items.map(it => it.titulo)).size === 1;
+      return a.items.map((it, i) => "<b>" + (i + 1) + "</b> " + esc(mismo && it.subtitulo ? it.subtitulo : it.titulo)).join(" &nbsp;·&nbsp; "); })() + "</p></a>";
 }
 
 function videoHtml(v) {
