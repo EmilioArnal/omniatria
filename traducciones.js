@@ -553,31 +553,3 @@ TRAD["3-potentes-para-animarnos"] = {
     ] }
 };
 
-
-/* ---------- Frases: Churchill ---------- */
-TRAD["3-frases-de-winston-churchill"] = {
-  en: { titulo: "3 quotes by Winston Churchill", entradilla: "Three quotes by Winston Churchill, with his trademark irony.",
-    items: [
-      { subtitulo: "On reports", cita: "This report, by its very length, defends itself against the risk of being read." },
-      { subtitulo: "On success", cita: "Success is the ability to go from failure to failure without losing your enthusiasm." },
-      { subtitulo: "On statistics", cita: "I only believe in statistics that I doctored myself." }
-    ] },
-  fr: { titulo: "3 citations de Winston Churchill", entradilla: "Trois citations de Winston Churchill, avec son ironie habituelle.",
-    items: [
-      { subtitulo: "Sur les rapports", cita: "Ce rapport, de par sa longueur même, se protège du risque d'être lu." },
-      { subtitulo: "Sur le succès", cita: "Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme." },
-      { subtitulo: "Sur les statistiques", cita: "Je ne crois qu'aux statistiques que j'ai moi-même falsifiées." }
-    ] },
-  zh: { titulo: "温斯顿·丘吉尔的 3 句名言", entradilla: "温斯顿·丘吉尔的三句名言，一如既往地充满讽刺。",
-    items: [
-      { titulo: "温斯顿·丘吉尔", subtitulo: "谈报告", cita: "这份报告篇幅之长，足以保护它免遭被阅读的风险。" },
-      { titulo: "温斯顿·丘吉尔", subtitulo: "谈成功", cita: "成功就是从一次失败走向另一次失败，却不失去热情的能力。" },
-      { titulo: "温斯顿·丘吉尔", subtitulo: "谈统计", cita: "我只相信我自己篡改过的统计数据。" }
-    ] },
-  ja: { titulo: "ウィンストン・チャーチルの名言 3 つ", entradilla: "いつもの皮肉が効いた、ウィンストン・チャーチルの三つの言葉。",
-    items: [
-      { titulo: "ウィンストン・チャーチル", subtitulo: "報告書について", cita: "この報告書は、その長さのおかげで、読まれる危険から守られている。" },
-      { titulo: "ウィンストン・チャーチル", subtitulo: "成功について", cita: "成功とは、失敗から失敗へと、熱意を失わずに進んでいく能力のことだ。" },
-      { titulo: "ウィンストン・チャーチル", subtitulo: "統計について", cita: "私が信じるのは、自分で改ざんした統計だけだ。" }
-    ] }
-};
