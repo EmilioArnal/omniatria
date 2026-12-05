@@ -553,3 +553,28 @@ TRAD["3-potentes-para-animarnos"] = {
     ] }
 };
 
+
+
+/* ---------- Historias: Fernández-Galiano ---------- */
+TRAD["3-mas-1-documentales-fernandez-galiano"] = {
+  en: { titulo: "3 + 1 documentaries by Luis Fernández-Galiano",
+    entradilla: "Today, 3 + 1 unmissable documentaries from the Juan March Foundation (a model of how to bring culture to everyone), made by Luis Fernández-Galiano: four films about the great cities that have shaped the history of Western culture.",
+    items: [ { titulo: "First documentary", videos: [ { titulo: "First documentary" } ] }, { titulo: "Second documentary", videos: [ { titulo: "Second documentary" } ] },
+             { titulo: "Third documentary", videos: [ { titulo: "Third documentary" } ] }, { titulo: "And one more", videos: [ { titulo: "And one more" } ] } ],
+    cierre: "A real pleasure, both the content and the way he explains it: what mastery of silences, of expression and of his movements on stage. (The videos are in Spanish.)" },
+  fr: { titulo: "3 + 1 documentaires de Luis Fernández-Galiano",
+    entradilla: "Aujourd'hui, 3 + 1 documentaires incontournables de la Fondation Juan March (un modèle de diffusion de la culture), réalisés par Luis Fernández-Galiano : quatre documentaires sur les grandes villes qui ont marqué l'histoire de la culture occidentale.",
+    items: [ { titulo: "Premier documentaire", videos: [ { titulo: "Premier documentaire" } ] }, { titulo: "Deuxième documentaire", videos: [ { titulo: "Deuxième documentaire" } ] },
+             { titulo: "Troisième documentaire", videos: [ { titulo: "Troisième documentaire" } ] }, { titulo: "Et un de plus", videos: [ { titulo: "Et un de plus" } ] } ],
+    cierre: "Un vrai plaisir, autant le fond que la manière dont il l'explique : quelle maîtrise des silences, de l'expression et de ses mouvements sur scène. (Les vidéos sont en espagnol.)" },
+  zh: { titulo: "路易斯·费尔南德斯-加利亚诺的 3 + 1 部纪录片",
+    entradilla: "今天为大家推荐胡安·马奇基金会（文化普及的典范）的 3 + 1 部不容错过的纪录片，由路易斯·费尔南德斯-加利亚诺制作：四部关于塑造了西方文化史的伟大城市的纪录片。",
+    items: [ { titulo: "第一部纪录片", videos: [ { titulo: "第一部纪录片" } ] }, { titulo: "第二部纪录片", videos: [ { titulo: "第二部纪录片" } ] },
+             { titulo: "第三部纪录片", videos: [ { titulo: "第三部纪录片" } ] }, { titulo: "再加一部", videos: [ { titulo: "再加一部" } ] } ],
+    cierre: "无论内容还是讲述方式，都是真正的享受：他对停顿、表达和舞台上一举一动的掌控令人叹服。（视频为西班牙语。）" },
+  ja: { titulo: "ルイス・フェルナンデス＝ガリアーノのドキュメンタリー 3 + 1",
+    entradilla: "今日は、フアン・マルチ財団（文化を広める見本のような存在）による、見逃せないドキュメンタリーを3＋1本。制作はルイス・フェルナンデス＝ガリアーノ。西洋文化の歴史の主役となった大都市を描く4本です。",
+    items: [ { titulo: "1本目", videos: [ { titulo: "1本目" } ] }, { titulo: "2本目", videos: [ { titulo: "2本目" } ] },
+             { titulo: "3本目", videos: [ { titulo: "3本目" } ] }, { titulo: "もう1本", videos: [ { titulo: "もう1本" } ] } ],
+    cierre: "内容も語り口も、まさに至福のひととき。沈黙の使い方、表現力、舞台での身のこなし、どれも見事です。（動画はスペイン語です。）" }
+};

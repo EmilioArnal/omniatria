@@ -316,6 +316,24 @@ const FOTOS_POR_DIA = [
    ===================================================================== */
 const ARTICULOS = [
   {
+    id: "3-mas-1-documentales-fernandez-galiano",
+    fecha: "2026-12-05",
+    categoria: "Historias",
+    titulo: "3 + 1 documentales de Luis Fernández-Galiano",
+    entradilla: "Hoy les pongo 3 + 1 documentales imperdibles de la Fundación Juan March (un ejemplo de divulgación de la cultura), realizados por Luis Fernández-Galiano: cuatro documentales sobre las principales ciudades que han protagonizado la historia de la cultura occidental.",
+    items: [
+      { titulo: "Primer documental", subtitulo: "Luis Fernández-Galiano · Fundación Juan March",
+        videos: [ { url: "https://www.youtube.com/watch?v=LsKpsAsPIBw", titulo: "Primer documental" } ] },
+      { titulo: "Segundo documental", subtitulo: "Luis Fernández-Galiano · Fundación Juan March",
+        videos: [ { url: "https://www.youtube.com/watch?v=-WnP4S-K1ZQ", titulo: "Segundo documental" } ] },
+      { titulo: "Tercer documental", subtitulo: "Luis Fernández-Galiano · Fundación Juan March",
+        videos: [ { url: "https://www.youtube.com/watch?v=1acOBbDvmHM", titulo: "Tercer documental" } ] },
+      { titulo: "Y uno más", subtitulo: "Luis Fernández-Galiano · Fundación Juan March",
+        videos: [ { url: "https://www.youtube.com/watch?v=q5q6CpOqPf4", titulo: "Y uno más" } ] }
+    ],
+    cierre: "Un auténtico placer el contenido y la forma en que lo explica: qué gran manejo de los silencios, de expresarse y de sus movimientos en el escenario."
+  },
+  {
     id: "3-potentes-para-animarnos",
     fecha: "2026-12-01",
     categoria: "Música",
@@ -577,6 +595,7 @@ function pintarIdiomas() {
 }
 
 /* ---------- Utilidades ---------- */
+function numPieza(i) { return i < 3 ? String(i + 1) : "+" + (i - 2); }
 function esc(t) {
   return String(t == null ? "" : t).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 }
@@ -608,7 +627,7 @@ function tarjeta(a0) {
   const a = loc(a0);
   return '<a class="tarjeta" href="#' + esc(a.id) + '"><div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div><h3>" + esc(a.titulo) + '</h3><p class="tres">' +
     (() => { const mismo = new Set(a.items.map(it => it.titulo)).size === 1;
-      return a.items.map((it, i) => "<b>" + (i + 1) + "</b> " + esc(mismo && it.subtitulo ? it.subtitulo : it.titulo)).join(" &nbsp;·&nbsp; "); })() + "</p></a>";
+      return a.items.map((it, i) => "<b>" + numPieza(i) + "</b> " + esc(mismo && it.subtitulo ? it.subtitulo : it.titulo)).join(" &nbsp;·&nbsp; "); })() + "</p></a>";
 }
 
 function videoHtml(v) {
@@ -656,7 +675,7 @@ function bloqueDestacado(a0) {
   return '<a class="destacado" href="#' + esc(a.id) + '"><div>' + '<div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div>" +
     "<h2>" + esc(a.titulo) + "</h2>" + (a.entradilla ? '<p class="entradilla">' + esc(a.entradilla) + "</p>" : "") + "</div>" +
     '<ol class="trio">' + a.items.map((it, i) =>
-      '<li><span class="num">' + (i + 1) + '</span><span class="nom">' + esc(it.titulo) + '<span class="sub">' + esc(it.cita ? T().comillas(it.cita) : it.subtitulo) + "</span></span></li>").join("") +
+      '<li><span class="num">' + numPieza(i) + '</span><span class="nom">' + esc(it.titulo) + '<span class="sub">' + esc(it.cita ? T().comillas(it.cita) : it.subtitulo) + "</span></span></li>").join("") +
     "</ol></a>";
 }
 function portada() {
@@ -678,7 +697,7 @@ function paginaTema(nombre) {
   const nombreVisible = tn(nombre);
   pintarMenu(slug(nombre));
   let h = '<header class="tema-cabecera"><h1>' + esc(nombreVisible) + "</h1>" + (t.descripcion ? '<p class="tema-descripcion">' + esc(td(nombre, t.descripcion)) + "</p>" : "") + "<p>" +
-    (lista.length ? lista.length + " " + (lista.length === 1 ? T().articulo1 : T().articuloN) + " · " + lista.length * 3 + " " + T().piezas : esc(T().vacioTema)) + "</p></header>";
+    (lista.length ? lista.length + " " + (lista.length === 1 ? T().articulo1 : T().articuloN) + " · " + lista.reduce((t, a) => t + a.items.length, 0) + " " + T().piezas : esc(T().vacioTema)) + "</p></header>";
   if (lista.length) {
     h += '<h2 class="seccion-titulo">' + esc(T().articulos) + '</h2><div class="rejilla">' + lista.map(tarjeta).join("") + "</div>";
     const filas = [];
@@ -703,7 +722,7 @@ function articulo(a0) {
   let h = '<article class="articulo"><a class="volver" href="#tema-' + slug(a.categoria) + '">' + esc(T().todoEn(tn(a.categoria))) + "</a>" + meta(a) +
     "<h1>" + esc(a.titulo) + "</h1>" + (a.entradilla ? '<p class="entradilla">' + esc(a.entradilla) + "</p>" : "");
   a.items.forEach((it, n) => {
-    h += '<section class="pieza"><div class="num" aria-hidden="true">' + (n + 1) + '</div><div class="pieza-cuerpo' + (it.imagen ? " con-cartel" : "") + '"><div><h2>' + esc(it.titulo) + "</h2>" +
+    h += '<section class="pieza"><div class="num" aria-hidden="true">' + numPieza(n) + '</div><div class="pieza-cuerpo' + (it.imagen ? " con-cartel" : "") + '"><div><h2>' + esc(it.titulo) + "</h2>" +
       (it.subtitulo ? '<div class="sub">' + esc(it.subtitulo) + "</div>" : "") +
       (it.contexto ? '<div class="contexto">' + parrafos(it.contexto) + "</div>" : "") +
       (it.cita ? "<blockquote>" + esc(T().comillas(it.cita)) + "</blockquote>" : "") +
