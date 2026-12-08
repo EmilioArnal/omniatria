@@ -251,6 +251,31 @@ html:lang(zh) .pieza blockquote, html:lang(ja) .pieza blockquote, html:lang(zh) 
 .enlace a:hover { text-decoration: underline; }
 .principal > .seccion-titulo:first-child { margin-top: 28px; }
 .destacado + .destacado { padding-top: 28px; }
+/* Destacados con color por tema */
+.destacado {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--c, var(--acento)) 16%, var(--tarjeta)) 0%, var(--tarjeta) 75%);
+  border: 1px solid color-mix(in srgb, var(--c, var(--acento)) 28%, var(--linea));
+  border-left: 6px solid var(--c, var(--acento));
+  border-radius: 14px; padding: 22px 26px; margin-bottom: 18px; gap: 26px;
+  box-shadow: 0 6px 20px -12px color-mix(in srgb, var(--c, var(--acento)) 60%, transparent);
+}
+.destacado + .destacado { padding-top: 22px; }
+.destacado h2 { font-size: clamp(1.35rem, 2.3vw, 1.85rem); letter-spacing: -0.015em; }
+.destacado:hover h2 { color: var(--c, var(--acento)); }
+.destacado .entradilla { font-size: 1rem; margin-top: 10px; }
+.destacado .etiqueta, .tarjeta .etiqueta { background: var(--c, var(--acento)); color: #fff; }
+.destacado .trio .num, .tarjeta .tres b { color: var(--c, var(--acento)); }
+.destacado .trio .num { font-size: 1.7rem; }
+.destacado .trio li { grid-template-columns: 2.4rem 1fr; padding-bottom: 10px; }
+.destacado .trio .nom { font-size: 1.05rem; }
+.destacado .trio .sub { font-size: 0.88rem; }
+.tarjeta { border-top: 4px solid var(--c, var(--acento)); }
+.tarjeta:hover { border-color: var(--c, var(--acento)); }
+@media (prefers-reduced-motion: no-preference) {
+  .destacado { transition: transform .15s, box-shadow .15s; }
+  .destacado:hover { transform: translateY(-2px); box-shadow: 0 10px 26px -12px color-mix(in srgb, var(--c, var(--acento)) 70%, transparent); }
+}
+@media (max-width: 760px) { .destacado { padding: 18px; } }
 </style>
 </head>
 <body>
@@ -614,6 +639,9 @@ function pintarIdiomas() {
 }
 
 /* ---------- Utilidades ---------- */
+const COLOR_TEMA = { Sinestesia: "#7b4bb7", Frases: "#c27c0e", "Películas": "#c0392b", Arte: "#138a8a", Historias: "#2e8b57",
+  Literatura: "#8a6d1f", "Música": "#2b5fc9", Musicales: "#b8336a", Series: "#4a5a6a" };
+function colorTema(c) { return COLOR_TEMA[c] || "#2b45c9"; }
 function numPieza(i) { return i < 3 ? String(i + 1) : "+" + (i - 2); }
 function esc(t) {
   return String(t == null ? "" : t).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
@@ -644,7 +672,7 @@ function meta(a) {
 }
 function tarjeta(a0) {
   const a = loc(a0);
-  return '<a class="tarjeta" href="#' + esc(a.id) + '"><div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div><h3>" + esc(a.titulo) + '</h3><p class="tres">' +
+  return '<a class="tarjeta" style="--c:' + colorTema(a.categoria) + '" href="#' + esc(a.id) + '"><div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div><h3>" + esc(a.titulo) + '</h3><p class="tres">' +
     (() => { const mismo = new Set(a.items.map(it => it.titulo)).size === 1;
       return a.items.map((it, i) => "<b>" + numPieza(i) + "</b> " + esc(mismo && it.subtitulo ? it.subtitulo : it.titulo)).join(" &nbsp;·&nbsp; "); })() + "</p></a>";
 }
@@ -691,7 +719,7 @@ function pintarMenu(actual) {
 
 function bloqueDestacado(a0) {
   const a = loc(a0);
-  return '<a class="destacado" href="#' + esc(a.id) + '"><div>' + '<div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div>" +
+    return '<a class="destacado" style="--c:' + colorTema(a.categoria) + '" href="#' + esc(a.id) + '"><div>'  + '<div class="meta"><span class="etiqueta">' + esc(tn(a.categoria)) + '</span><time>' + fechaLarga(a.fecha) + "</time></div>" +
     "<h2>" + esc(a.titulo) + "</h2>" + (a.entradilla ? '<p class="entradilla">' + esc(a.entradilla) + "</p>" : "") + "</div>" +
     '<ol class="trio">' + a.items.map((it, i) =>
       '<li><span class="num">' + numPieza(i) + '</span><span class="nom">' + esc(it.titulo) + '<span class="sub">' + esc(it.cita ? T().comillas(it.cita) : it.subtitulo) + "</span></span></li>").join("") +
