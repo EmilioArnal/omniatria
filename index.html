@@ -701,9 +701,8 @@ function portada() {
   const lista = ordenados();
   pintarMenu("");
   if (!lista.length) { contenido.innerHTML = '<p class="vacio" style="padding:40px 0">' + esc(T().pronto) + "</p>"; return; }
-  const ultimoDia = lista[0].fecha;
-  const delDia = lista.filter(a => a.fecha === ultimoDia), resto = lista.filter(a => a.fecha !== ultimoDia);
-  let h = '<h2 class="seccion-titulo">' + esc(T().loUltimo) + " · " + fechaLarga(ultimoDia) + "</h2>" + delDia.map(bloqueDestacado).join("");
+  const destacados = lista.slice(0, 3), resto = lista.slice(3);
+  let h = '<h2 class="seccion-titulo">' + esc(T().loUltimo) + "</h2>" + destacados.map(bloqueDestacado).join("");
   h += fotosDelDia("lateral-movil");
   h += resto.length ? '<h2 class="seccion-titulo">' + esc(T().anteriores) + '</h2><div class="rejilla">' + resto.map(tarjeta).join("") + "</div>" : '<div style="height:48px"></div>';
   contenido.innerHTML = conLateral(h);
