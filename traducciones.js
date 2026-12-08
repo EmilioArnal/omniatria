@@ -529,27 +529,27 @@ TRAD["egipto-1"] = {
 TRAD["3-potentes-para-animarnos"] = {
   en: { titulo: "3 powerful ones to lift us up", entradilla: "Three songs with real punch to lift your spirits.",
     items: [
-      { texto: "Lemmy at his purest: a slow, heavy, dark song about war and human cruelty.", enlaces: [ { texto: "Read the lyrics (Last.fm)" } ] },
-      { texto: "It opens with the toll of a bell and kicks off Back in Black, the first album with Brian Johnson after Bon Scott's death.", enlaces: [ { texto: "Read the lyrics (Last.fm)" } ] },
-      { texto: "A pharaoh who doesn't want to die, the eye of Horus and Osiris: Iron Maiden went to Egypt too. A perfect fit after today's post on Egypt.", enlaces: [ { texto: "Read the lyrics (Last.fm)" } ] }
+      { texto: "Lemmy at his purest: a slow, heavy, dark song about war and human cruelty." },
+      { texto: "It opens with the toll of a bell and kicks off Back in Black, the first album with Brian Johnson after Bon Scott's death." },
+      { texto: "A pharaoh who doesn't want to die, the eye of Horus and Osiris: Iron Maiden went to Egypt too. A perfect fit after today's post on Egypt." }
     ] },
   fr: { titulo: "3 morceaux puissants pour nous remonter le moral", entradilla: "Trois chansons qui ont du punch pour remonter le moral.",
     items: [
-      { texto: "Lemmy à l'état pur : un morceau lent, lourd et sombre sur la guerre et la cruauté humaine.", enlaces: [ { texto: "Lire les paroles (Last.fm)" } ] },
-      { texto: "Il commence par le glas d'une cloche et ouvre Back in Black, le premier album avec Brian Johnson après la mort de Bon Scott.", enlaces: [ { texto: "Lire les paroles (Last.fm)" } ] },
-      { texto: "Un pharaon qui ne veut pas mourir, l'œil d'Horus et Osiris : Iron Maiden aussi est allé en Égypte. Tombe à pic après l'article d'aujourd'hui sur l'Égypte.", enlaces: [ { texto: "Lire les paroles (Last.fm)" } ] }
+      { texto: "Lemmy à l'état pur : un morceau lent, lourd et sombre sur la guerre et la cruauté humaine." },
+      { texto: "Il commence par le glas d'une cloche et ouvre Back in Black, le premier album avec Brian Johnson après la mort de Bon Scott." },
+      { texto: "Un pharaon qui ne veut pas mourir, l'œil d'Horus et Osiris : Iron Maiden aussi est allé en Égypte. Tombe à pic après l'article d'aujourd'hui sur l'Égypte." }
     ] },
   zh: { titulo: "3 首提神的强劲歌曲", entradilla: "三首充满力量的歌，为你提振精神。",
     items: [
-      { texto: "最纯粹的莱米：一首缓慢、沉重而黑暗的歌，关于战争与人性的残酷。", enlaces: [ { texto: "查看歌词（Last.fm）" } ] },
-      { texto: "以一声钟响开场，是《Back in Black》的第一首歌，也是邦·斯科特去世后布莱恩·约翰逊加入的第一张专辑。", enlaces: [ { texto: "查看歌词（Last.fm）" } ] },
-      { texto: "一位不愿死去的法老、荷鲁斯之眼与奥西里斯：铁娘子乐队也去了埃及。在今天关于埃及的文章之后，正好应景。", enlaces: [ { texto: "查看歌词（Last.fm）" } ] }
+      { texto: "最纯粹的莱米：一首缓慢、沉重而黑暗的歌，关于战争与人性的残酷。" },
+      { texto: "以一声钟响开场，是《Back in Black》的第一首歌，也是邦·斯科特去世后布莱恩·约翰逊加入的第一张专辑。" },
+      { texto: "一位不愿死去的法老、荷鲁斯之眼与奥西里斯：铁娘子乐队也去了埃及。在今天关于埃及的文章之后，正好应景。" }
     ] },
   ja: { titulo: "元気が出るパワフルな 3 曲", entradilla: "気分を上げてくれる、力強い3曲。",
     items: [
-      { texto: "レミーの真骨頂。戦争と人間の残酷さを歌った、遅く、重く、暗い一曲。", enlaces: [ { texto: "歌詞を読む（Last.fm）" } ] },
-      { texto: "鐘の音で始まり、『Back in Black』の幕を開ける曲。ボン・スコットの死後、ブライアン・ジョンソンが加わった最初のアルバムです。", enlaces: [ { texto: "歌詞を読む（Last.fm）" } ] },
-      { texto: "死にたくないファラオ、ホルスの目、オシリス。アイアン・メイデンもエジプトへ行きました。今日のエジプトの記事にぴったりです。", enlaces: [ { texto: "歌詞を読む（Last.fm）" } ] }
+      { texto: "レミーの真骨頂。戦争と人間の残酷さを歌った、遅く、重く、暗い一曲。" },
+      { texto: "鐘の音で始まり、『Back in Black』の幕を開ける曲。ボン・スコットの死後、ブライアン・ジョンソンが加わった最初のアルバムです。" },
+      { texto: "死にたくないファラオ、ホルスの目、オシリス。アイアン・メイデンもエジプトへ行きました。今日のエジプトの記事にぴったりです。" }
     ] }
 };
 
@@ -585,8 +585,7 @@ TRAD["3-mas-1-de-country"] = {
   en: { titulo: "3 + 1 of American country", entradilla: "Today we head into American country music. Here are three videos… and one more.",
     items: [
       { subtitulo: "Johnny Cash, Kris Kristofferson, Waylon Jennings and Willie Nelson",
-        texto: "A concert starring some of the greats of country: Johnny Cash, Kris Kristofferson, Waylon Jennings and Willie Nelson.",
-        enlaces: [ { texto: "Read the lyrics (Last.fm)" } ] },
+        texto: "A concert starring some of the greats of country: Johnny Cash, Kris Kristofferson, Waylon Jennings and Willie Nelson." },
       { subtitulo: "A John Denver song", texto: "Here's their version of John Denver's legendary song." },
       { subtitulo: "Banjo Odyssey · live", texto: "You can stop right here with this Banjo Odyssey by The Dead South, live, as it should be." },
       { texto: "And an extra: recently passed away, an exceptional artist and person, an example of resilience and love for her own." }
@@ -594,8 +593,7 @@ TRAD["3-mas-1-de-country"] = {
   fr: { titulo: "3 + 1 de country américaine", entradilla: "Aujourd'hui, plongée dans la musique country américaine. Voici trois vidéos… et une de plus.",
     items: [
       { subtitulo: "Johnny Cash, Kris Kristofferson, Waylon Jennings et Willie Nelson",
-        texto: "Un concert réunissant des grands de la country : Johnny Cash, Kris Kristofferson, Waylon Jennings et Willie Nelson.",
-        enlaces: [ { texto: "Lire les paroles (Last.fm)" } ] },
+        texto: "Un concert réunissant des grands de la country : Johnny Cash, Kris Kristofferson, Waylon Jennings et Willie Nelson." },
       { subtitulo: "Une chanson de John Denver", texto: "Voici leur version de la chanson mythique de John Denver." },
       { subtitulo: "Banjo Odyssey · en concert", texto: "On peut s'arrêter sur ce Banjo Odyssey de The Dead South, en concert, comme il se doit." },
       { texto: "Et un ajout : récemment disparue, une artiste et une personne exceptionnelle, un exemple de dépassement de soi et d'amour pour les siens." }
@@ -603,8 +601,7 @@ TRAD["3-mas-1-de-country"] = {
   zh: { titulo: "3 + 1 首美国乡村音乐", entradilla: "今天我们走进美国乡村音乐。为大家推荐三段视频……外加一段。",
     items: [
       { subtitulo: "约翰尼·卡什、克里斯·克里斯托弗森、韦伦·詹宁斯和威利·纳尔逊",
-        texto: "一场由乡村音乐巨星共同主演的音乐会：约翰尼·卡什、克里斯·克里斯托弗森、韦伦·詹宁斯和威利·纳尔逊。",
-        enlaces: [ { texto: "查看歌词（Last.fm）" } ] },
+        texto: "一场由乡村音乐巨星共同主演的音乐会：约翰尼·卡什、克里斯·克里斯托弗森、韦伦·詹宁斯和威利·纳尔逊。" },
       { subtitulo: "约翰·丹佛的一首歌", texto: "这是他们翻唱的约翰·丹佛的经典名曲。" },
       { subtitulo: "Banjo Odyssey · 现场版", texto: "不妨停下来听听 The Dead South 的这首《Banjo Odyssey》，现场演出，原汁原味。" },
       { titulo: "多莉·帕顿", texto: "再加一段：最近离世的她，是一位杰出的艺术家，也是一个了不起的人，是自强不息、深爱家人的榜样。" }
@@ -612,8 +609,7 @@ TRAD["3-mas-1-de-country"] = {
   ja: { titulo: "アメリカのカントリー 3 + 1", entradilla: "今日はアメリカのカントリー・ミュージックの世界へ。動画を3本……そしてもう1本。",
     items: [
       { subtitulo: "ジョニー・キャッシュ、クリス・クリストファーソン、ウェイロン・ジェニングス、ウィリー・ネルソン",
-        texto: "カントリーの大物たちが共演したコンサート。ジョニー・キャッシュ、クリス・クリストファーソン、ウェイロン・ジェニングス、ウィリー・ネルソン。",
-        enlaces: [ { texto: "歌詞を読む（Last.fm）" } ] },
+        texto: "カントリーの大物たちが共演したコンサート。ジョニー・キャッシュ、クリス・クリストファーソン、ウェイロン・ジェニングス、ウィリー・ネルソン。" },
       { subtitulo: "ジョン・デンバーの曲", texto: "ジョン・デンバーの名曲を、彼らのカバーで。" },
       { subtitulo: "Banjo Odyssey · ライブ", texto: "The Dead South の「Banjo Odyssey」で足を止めてみてください。ライブで、まさにこうでなくては。" },
       { titulo: "ドリー・パートン", texto: "そして追加でもう1本。最近亡くなった、類まれなアーティストであり人物。困難を乗り越え、家族を愛し続けた人のお手本です。" }
