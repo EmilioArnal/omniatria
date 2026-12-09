@@ -615,3 +615,38 @@ TRAD["3-mas-1-de-country"] = {
       { titulo: "ドリー・パートン", texto: "そして追加でもう1本。最近亡くなった、類まれなアーティストであり人物。困難を乗り越え、家族を愛し続けた人のお手本です。" }
     ] }
 };
+
+
+/* ---------- Musicales: Rocky Horror ---------- */
+TRAD["rocky-horror-show"] = {
+  en: { entradilla: "Today's post is devoted to the film / musical The Rocky Horror Show. It has it all: an unusual story, rock rhythms, ballads… It always makes you feel better and want to dance.",
+    items: [
+      { subtitulo: "A performance", texto: "The first is a performance at a “Tiny Desk Concert”." },
+      { subtitulo: "London", texto: "Second, this production in London's West End." },
+      { titulo: "The film", texto: "And finally, the film, with Tim Curry as Dr Frank-N-Furter.", videos: [ { titulo: "The film" } ] },
+      { titulo: "The soundtrack", subtitulo: "And one more", texto: "I'm also adding the link to the soundtrack.", videos: [ { titulo: "The soundtrack" } ] }
+    ] },
+  fr: { entradilla: "Aujourd'hui, l'article est consacré au film / comédie musicale The Rocky Horror Show. Il a tout : une histoire différente, des rythmes rock, des ballades… On s'y sent toujours mieux et on a envie de danser.",
+    items: [
+      { subtitulo: "Une prestation", texto: "La première est une prestation dans un « Tiny Desk Concert »." },
+      { subtitulo: "Londres", texto: "Deuxièmement, cette représentation dans le West End londonien." },
+      { titulo: "Le film", texto: "Et enfin, le film, avec Tim Curry dans le rôle du docteur Frank-N-Furter.", videos: [ { titulo: "Le film" } ] },
+      { titulo: "La bande originale", subtitulo: "Et un de plus", texto: "J'ajoute aussi le lien vers la bande originale.", videos: [ { titulo: "La bande originale" } ] }
+    ] },
+  zh: { titulo: "洛基恐怖秀：3 + 1",
+    entradilla: "今天的文章献给电影兼音乐剧《洛基恐怖秀》。它什么都有：与众不同的故事、摇滚节奏、抒情曲……总能让人心情变好，想要跳舞。",
+    items: [
+      { subtitulo: "一场演出", texto: "第一段是“Tiny Desk Concert”中的一场演出。" },
+      { titulo: "伦敦西区", subtitulo: "伦敦", texto: "第二段是伦敦西区的这场演出。", videos: [ { titulo: "伦敦西区" } ] },
+      { titulo: "电影", texto: "最后是电影，蒂姆·柯里饰演弗兰克·N·弗特博士。", videos: [ { titulo: "电影" } ] },
+      { titulo: "原声音乐", subtitulo: "再加一个", texto: "我也附上原声音乐的链接。", videos: [ { titulo: "原声音乐" } ] }
+    ] },
+  ja: { titulo: "ロッキー・ホラー・ショー：3 + 1",
+    entradilla: "今日は映画でありミュージカルでもある『ロッキー・ホラー・ショー』に捧げます。風変わりな物語、ロックのリズム、バラード……すべてが揃っていて、いつも気分が上がり、踊りたくなります。",
+    items: [
+      { subtitulo: "パフォーマンス", texto: "1本目は「Tiny Desk Concert」でのパフォーマンス。" },
+      { titulo: "ウエスト・エンド", subtitulo: "ロンドン", texto: "2本目は、ロンドンのウエスト・エンドでの公演。", videos: [ { titulo: "ウエスト・エンド" } ] },
+      { titulo: "映画", texto: "そして最後に映画。フランク・N・フルター博士を演じるのはティム・カリーです。", videos: [ { titulo: "映画" } ] },
+      { titulo: "サウンドトラック", subtitulo: "もう1本", texto: "サウンドトラックのリンクも載せておきます。", videos: [ { titulo: "サウンドトラック" } ] }
+    ] }
+};
