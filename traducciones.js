@@ -650,3 +650,46 @@ TRAD["rocky-horror-show"] = {
       { titulo: "サウンドトラック", subtitulo: "もう1本", texto: "サウンドトラックのリンクも載せておきます。", videos: [ { titulo: "サウンドトラック" } ] }
     ] }
 };
+
+
+/* ---------- Frases: tiempo y olvido ---------- */
+TRAD["3-frases-sobre-el-tiempo-y-el-olvido"] = {
+  en: { titulo: "3 quotes on time and oblivion",
+    items: [
+      { subtitulo: "Hydriotaphia, Urn Burial (1658)",
+        cita: "More deeds lie buried in silence than are recorded, and the largest volumes are but epitomes of what has happened. Some events never come to light; many have been declared; many more were swallowed by darkness and the caverns of oblivion." },
+      { subtitulo: "To his wife, Nusch",
+        texto: "Nusch, his wife, died suddenly on 28 November 1946. Éluard wrote “Notre vie” (“Our Life”) for her, a poem that opens with that very date and the certainty that they will not grow old together. It is in the book Le temps déborde (“Time Overflows”, 1947)." },
+      { cita: "From there life fled, leaving fields so often empty and untilled; perhaps crumbling walls, traces of a past that helped to shape the soul of a people.",
+        texto: "In memory of my father's abandoned village, Berbusa." }
+    ] },
+  fr: { titulo: "3 citations sur le temps et l'oubli",
+    items: [
+      { subtitulo: "Hydriotaphia, Urne funéraire (1658)",
+        cita: "Plus de faits sont ensevelis dans le silence qu'enregistrés, et les volumes les plus copieux ne sont que des abrégés de ce qui s'est passé. Certains événements ne voient jamais le jour ; beaucoup ont été rapportés ; bien plus encore ont été dévorés par l'obscurité et les cavernes de l'oubli." },
+      { subtitulo: "À sa femme, Nusch",
+        texto: "Nusch, sa femme, mourut subitement le 28 novembre 1946. Éluard lui écrivit « Notre vie », un poème qui s'ouvre sur cette date même et sur la certitude qu'ils ne vieilliront pas ensemble. Il figure dans le recueil Le temps déborde (1947)." },
+      { cita: "De là, la vie s'enfuit, laissant bien souvent des champs dépeuplés et incultes ; peut-être des pans de murs rongés, vestiges d'un passé qui contribua à façonner l'âme d'un peuple.",
+        texto: "En souvenir du village abandonné de mon père, Berbusa." }
+    ] },
+  zh: { titulo: "关于时间与遗忘的 3 句话",
+    items: [
+      { titulo: "托马斯·布朗", subtitulo: "《瓮葬》（1658）",
+        cita: "被埋没于沉默中的事远多于被记载下来的；卷帙浩繁的书，不过是已发生之事的摘要。有些事件从未见天日；许多已被讲述；更多的则被黑暗与遗忘的洞穴吞噬。" },
+      { titulo: "保尔·艾吕雅", subtitulo: "致妻子努什",
+        texto: "他的妻子努什于 1946 年 11 月 28 日猝然离世。艾吕雅为她写下《我们的生活》（Notre vie），这首诗正是以那个日期开篇，带着他们再也无法一起变老的确知。收录于诗集《时间溢出》（Le temps déborde，1947）。" },
+      { titulo: "里卡多·德尔·阿尔科",
+        cita: "生命从那里逃离，留下的常常是荒无人烟、无人耕种的田地；或许还有被侵蚀的残垣，那是一段曾帮助塑造一个民族灵魂的过去的遗迹。",
+        texto: "谨以此纪念我父亲那座被遗弃的村庄——贝尔布萨（Berbusa）。" }
+    ] },
+  ja: { titulo: "時間と忘却についての 3 つの言葉",
+    items: [
+      { titulo: "トマス・ブラウン", subtitulo: "『壺葬論』（1658）",
+        cita: "記録されたことよりも、沈黙のうちに埋もれたことのほうが多い。どれほど大部な書物も、起きたことの要約にすぎない。ある出来事は決して日の目を見ず、多くは語られ、さらに多くは闇と忘却の洞窟に呑み込まれた。" },
+      { titulo: "ポール・エリュアール", subtitulo: "妻ニュッシュへ",
+        texto: "妻ニュッシュは1946年11月28日に突然この世を去りました。エリュアールは彼女に「Notre vie（私たちの人生）」を書きます。まさにその日付で始まり、もう二人で年老いることはないという確信をうたった詩です。詩集『Le temps déborde（時はあふれる）』（1947年）に収められています。" },
+      { titulo: "リカルド・デル・アルコ",
+        cita: "そこから生命は逃げ去り、多くの場合、人の住まない荒れた畑が残された。あるいは朽ちかけた壁、ひとつの民族の魂をかたちづくるのに寄与した過去の名残が。",
+        texto: "父の、今は人の住まなくなった村、ベルブサの思い出に。" }
+    ] }
+};
